@@ -3,17 +3,18 @@ package com.you.day1.service;
 import java.util.List;
 import java.util.Optional;
 
-import com.you.day1.entities.Parent;
+import com.you.day1.dto.parent.ParentResponse;
+import com.you.day1.dto.parent.ParentUpsertRequest;
 
 public interface ParentService {
 
-    List<Parent> findByAll();
+    List<ParentResponse> findByAll();
 
-    Optional<Parent> findById(Long id);
+    Optional<ParentResponse> findById(Long id);
 
-    Parent save(Parent parent);
+    ParentResponse save(ParentUpsertRequest parent);
 
-    Parent update(Long id, Parent parent);
+    ParentResponse update(Long id, ParentUpsertRequest parent);
 
     void deleteById(Long id);
 }

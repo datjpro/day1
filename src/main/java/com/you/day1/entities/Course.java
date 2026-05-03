@@ -1,12 +1,18 @@
 package com.you.day1.entities;
 
+import java.math.BigDecimal;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
 import lombok.Data;
+import lombok.EqualsAndHashCode;
 
 @Entity
 @Data
-public class Course {
+@Table(name = "courses")
+@EqualsAndHashCode(callSuper = true)
+public class Course extends BaseEntity {
 
     @Column(columnDefinition = "varchar(20)")
     private String courseCode;
@@ -17,10 +23,10 @@ public class Course {
     @Column(columnDefinition = "text")
     private String description;
 
-    private double tuitionFee;
+    private BigDecimal tuitionFee;
 
     private int totalSessions;
 
-    private byte isActive;
+    private Boolean isActive;
 
 }
