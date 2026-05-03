@@ -5,6 +5,5 @@ spring:
     username: ${DB_USERNAME:root}
     password: ${DB_PASSWORD:123456}
   jpa:
-    properties:
-      hibernate:
-        
+    hibernate:
+      ddl-auto: update
